@@ -1,5 +1,7 @@
 # AI 기초체력훈련 커리큘럼
 
+> K-디지털 기초역량훈련 AI 기초체력훈련 과정 커리큘럼 — Python, 제조 데이터 분석, ML/DL, 배포 27차시
+
 본 저장소는 K-디지털 기초역량훈련 과정 중 **AI 기초체력훈련** 커리큘럼 개발 프로젝트입니다.
 
 ## 프로젝트 개요
@@ -63,8 +65,8 @@ Tools: Anaconda, Jupyter Notebook, VS Code, Docker
 - KAMP (한국AI제조플랫폼) - 제조 AI 데이터셋 기반 합성 데이터
 - 공공데이터포털, AI 허브, Kaggle, UCI ML Repository
 - 내장 데이터셋: Iris, Wine, Breast Cancer, MNIST 등
-- `강의교안/실습 자료/`: 실습용 CSV 10종 (APS failure, 산업단지현황,
-  hydraulic, semiconductor wafer, steel industry, wine quality 등)
+- `강의교안/실습 자료/`: 실습용 CSV 9종 (APS failure, 산업단지현황,
+  hydraulic, semiconductor wafer, steel industry, wine quality 등). `sensor.csv`는 GitHub 용량 제한(100MB)으로 저장소에서 제외
 
 ## 디렉토리 구조
 
@@ -76,7 +78,7 @@ Tools: Anaconda, Jupyter Notebook, VS Code, Docker
 │   ├── 번외/                  # 번외 D·E·F (심화 실습)
 │   ├── 실습 노트북/           # Lecture2~27 (.ipynb) 25개
 │   ├── 실습과제/              # Q1~Q5 + 종합 프로젝트 노트북/명세
-│   ├── 실습 자료/             # 실습용 CSV 데이터 10종
+│   ├── 실습 자료/             # 실습용 CSV 데이터 9종
 │   ├── data/
 │   ├── 강의계획서_최종.md
 │   ├── 오리엔테이션.md
